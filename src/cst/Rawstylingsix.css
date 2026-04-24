@@ -1,0 +1,33 @@
+.rssnavbar{
+    background-color: aqua;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+a{
+    text-decoration: none;
+    
+    color: rgb(228, 57, 71);
+}
+
+li{
+    list-style-type: none;
+    display: inline;
+    color: aliceblue;
+}
+
+.rssouter{
+  height: 400px;
+  width: 400px;
+  background-color: cornflowerblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.rssinner {
+    height: 100px;
+    width: 100px;
+    background-color: rgb(100, 237, 118);
+}

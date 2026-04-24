@@ -1,0 +1,52 @@
+
+.rahea{
+  font-weight: 100;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.ra2{
+  font-weight: 200;
+  font-size: 60px;
+}
+.ra3{
+
+    font-weight: 500;
+
+}
+.ra4{
+
+    font-weight: 900;
+
+}
+
+.rap1{
+    text-align: start;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.rap2{
+    text-align: end;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    line-height: 20px;
+}
+
+
+.rapra{
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.raprap{
+    font-family: "Times New Roman";
+}
+
+.raouter{
+
+    font-size: 25px;
+}
+
+.rainner{
+
+    font-size: 10px;
+
+}
